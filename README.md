@@ -1,10 +1,11 @@
 # Bringhurst Typography Skill
 
-Human-facing overview for the `bringhurst-typography` Codex skill.
+Human-facing overview for the `bringhurst-typography` agent skill.
 
 ## What This Skill Does
 
-Applies principles from *The Elements of Typographic Style* to:
+Applies principles from _The Elements of Typographic Style_ to:
+
 - UI and web typography
 - Editorial and long-form layouts
 - PDF/print typography review
@@ -23,11 +24,11 @@ Applies principles from *The Elements of Typographic Style* to:
 
 Use:
 
-`$bringhurst-typography`
+`/bringhurst-typography`
 
 Example prompt:
 
-`Use $bringhurst-typography to audit this landing page typography and suggest fixes in priority order.`
+`Use /bringhurst-typography to audit this landing page typography and suggest fixes in priority order.`
 
 ## Notes
 
